@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Training data and logs (too large, can be regenerated)
+*.npy
+log/
+train/
+test/
+
+# Camera pictures from each run
+testpicture/
+
+# Never commit tokens or passwords
+.env
+secrets.py

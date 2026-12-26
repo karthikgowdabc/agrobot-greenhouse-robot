@@ -1,0 +1,13 @@
+# The original package versions were not recorded.
+# tflearn is an old library: use Python 3.9 and an older TensorFlow 2 release.
+numpy<1.24
+opencv-python
+Pillow
+matplotlib
+tqdm
+tensorflow
+tflearn
+telepot
+pyserial
+smbus
+RPi.GPIO
