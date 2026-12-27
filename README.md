@@ -6,6 +6,8 @@ each result on Telegram. A separate Bluetooth mode lets a person drive it by han
 
 Bachelor's thesis, Dayananda Sagar College of Engineering, Bengaluru, 2024. Team of 4.
 
+![The Agrobot robot](images/agrobot.jpg)
+
 ## My part
 
 - Python code for the sensors and the motor control
@@ -87,8 +89,17 @@ On the Raspberry Pi, with I2C, serial and the camera enabled:
 - `train.py` validates on its own training pictures, so only the test result above is meaningful.
 - Automatic and Bluetooth mode are two separate programs.
 
+## Dataset
+
+About 70 % of the images came from the public PlantVillage dataset. Another 20 % were our
+own photos, taken in a friend's small tomato greenhouse. The remaining 10 % were made by
+data augmentation such as rotation and brightness changes. Augmented copies may appear in
+both the training and test images, which could make the test result look better than it is.
+
 ## Credits
 
-TO FILL IN BEFORE MAKING THIS REPO PUBLIC: teammates, dataset source, and the origin of the
-CNN code and trained model. The CNN code follows the public "Dogs vs Cats with TFLearn" tutorial
-by sentdex (pythonprogramming.net), adapted to six leaf classes.
+Team: Karthik B C, KIRAN K C, ANIRUDH NARAHARITHEERTHA, DEVENDRA SUBHASH NILAJAGI.
+
+We wrote the code and trained the CNN together as a team. The CNN code follows the public
+"Dogs vs Cats with TFLearn" tutorial by sentdex (pythonprogramming.net), adapted to six
+leaf classes.
